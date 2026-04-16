@@ -1,0 +1,9 @@
+jaffle_shop:
+  outputs:
+    dev:
+      type: sqlite
+      threads: 1
+      database: jaffle_shop
+      schema: main
+      path: ./jaffle_shop.db
+  target: dev
